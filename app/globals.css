@@ -279,15 +279,17 @@ textarea {
 }
 
 .role-one { transform: translate(-50%, -50%) rotate(0deg) translateX(var(--role-radius)); }
-.role-two { transform: translate(-50%, -50%) rotate(72deg) translateX(var(--role-radius)); }
-.role-three { transform: translate(-50%, -50%) rotate(144deg) translateX(var(--role-radius)); }
-.role-four { transform: translate(-50%, -50%) rotate(216deg) translateX(var(--role-radius)); }
-.role-five { transform: translate(-50%, -50%) rotate(288deg) translateX(var(--role-radius)); }
+.role-two { transform: translate(-50%, -50%) rotate(60deg) translateX(var(--role-radius)); }
+.role-three { transform: translate(-50%, -50%) rotate(120deg) translateX(var(--role-radius)); }
+.role-four { transform: translate(-50%, -50%) rotate(180deg) translateX(var(--role-radius)); }
+.role-five { transform: translate(-50%, -50%) rotate(240deg) translateX(var(--role-radius)); }
+.role-six { transform: translate(-50%, -50%) rotate(300deg) translateX(var(--role-radius)); }
 .role-one .role-counter-angle { transform: rotate(0deg); }
-.role-two .role-counter-angle { transform: rotate(-72deg); }
-.role-three .role-counter-angle { transform: rotate(-144deg); }
-.role-four .role-counter-angle { transform: rotate(-216deg); }
-.role-five .role-counter-angle { transform: rotate(-288deg); }
+.role-two .role-counter-angle { transform: rotate(-60deg); }
+.role-three .role-counter-angle { transform: rotate(-120deg); }
+.role-four .role-counter-angle { transform: rotate(-180deg); }
+.role-five .role-counter-angle { transform: rotate(-240deg); }
+.role-six .role-counter-angle { transform: rotate(-300deg); }
 
 .about-copy {
   width: min(100%, 640px);

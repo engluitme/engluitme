@@ -19,7 +19,7 @@ lk.onclick = function () {
   lk.classList.remove('open');
 };
 
-var titles = ['Software Engineer', 'Tech Entrepreneur'];
+var titles = ['Software Engineer', 'Property Developer', 'Tech Entrepreneur'];
 var titleIndex = 0;
 var titleCharacter = 0;
 var deletingTitle = false;

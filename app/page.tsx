@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { FormEvent, useEffect, useState } from "react";
 
-const roles = ["Software Engineer", "Tech Entrepreneur"];
+const roles = ["Software Engineer", "Property Developer", "Tech Entrepreneur"];
 const aboutText =
   "Visionary | An Exceptional Technopreneur | Unique Blend of Technical Expertise | Entrepreneurial Vision | Relentless Drive for Innovation in Financial Markets | Software Engineer";
 
@@ -344,6 +344,11 @@ export default function Home() {
                         <span className="role-counter-spin">Strategic Planner</span>
                       </span>
                     </span>
+                    <span className="portrait-label orbit-label role-six">
+                      <span className="role-counter-angle">
+                        <span className="role-counter-spin">Property Developer</span>
+                      </span>
+                    </span>
                     <span className="portrait-label orbit-label role-four">
                       <span className="role-counter-angle">
                         <span className="role-counter-spin">Innovation Lead</span>
@@ -383,6 +388,22 @@ export default function Home() {
                     {aboutText.slice(0, aboutProgress)}
                     <span className="cursor" />
                   </p>
+                  <div className="mt-4 rounded-lg border border-[var(--line)] bg-[var(--panel)] px-5 py-4 text-base text-[var(--mute)]">
+                    <b className="font-normal text-[var(--cyan)]">Property Development</b>
+                    <p className="mt-1">
+                      I apply strategic planning and innovation to property development,
+                      turning well-defined opportunities into valuable, practical spaces.
+                    </p>
+                    <a
+                      className="button-primary mt-4 inline-flex items-center gap-3"
+                      href="https://allfixinteriors.co.zw"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      View my work
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
                 </div>
               </div>
             </Reveal>
@@ -508,6 +529,30 @@ export default function Home() {
                   rel="noopener noreferrer"
                 >
                   View my work
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </article>
+            </Reveal>
+            <Reveal>
+              <article className="mt-5 grid items-center gap-8 overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--card)] p-7 min-[861px]:grid-cols-[1fr_auto] min-[861px]:p-10">
+                <div>
+                  <p className="mb-2 text-xs uppercase tracking-[0.2em] text-[var(--teal)]">
+                    Property development
+                  </p>
+                  <h3 className="mb-3 text-2xl font-light text-[var(--text)]">
+                    All Fix Interiors
+                  </h3>
+                  <p className="max-w-2xl">
+                    View my property development work and projects on All Fix Interiors.
+                  </p>
+                </div>
+                <a
+                  className="button-primary inline-flex items-center gap-3 justify-self-start"
+                  href="https://allfixinteriors.co.zw"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View property work
                   <span aria-hidden="true">↗</span>
                 </a>
               </article>
