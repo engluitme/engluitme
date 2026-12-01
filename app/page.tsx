@@ -395,13 +395,19 @@ export default function Home() {
                       turning well-defined opportunities into valuable, practical spaces.
                     </p>
                     <a
-                      className="button-primary mt-4 inline-flex items-center gap-3"
+                      className="market-engineers-link mt-3 inline-flex items-center gap-2 text-sm"
                       href="https://allfixinteriors.co.zw"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      aria-label="All Fix Interiors website"
                     >
-                      View my work
-                      <span aria-hidden="true">↗</span>
+                      <svg
+                        className="h-5 w-5 fill-none stroke-current"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" />
+                      </svg>
+                      All Fix Interiors
                     </a>
                   </div>
                 </div>
